@@ -1,0 +1,6 @@
+{
+  "name": "RaiDesign-AI",
+  "description": "AI-powered website and portal designer for creating websites, dashboards, online stores, and portals from natural language prompts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
